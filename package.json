@@ -14,10 +14,10 @@
     "start": "stencil build --watch --serve"
   },
   "devDependencies": {
-    "@stencil/core": "^4.45.5",
+    "@stencil/core": "^4.45.6",
     "fs-extra": "^11.4.1"
   },
   "dependencies": {
-    "marked": "^18.2.1"
+    "marked": "^18.3.0"
   }
 }
